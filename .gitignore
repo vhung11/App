@@ -1,51 +1,43 @@
 # Build output
 bin/
 obj/
-out/
-
-# Rider / ReSharper
-.idea/
-*.sln.iml
-_ReSharper*/
-*.[Rr]e[Ss]harper
 
 # User-specific files
 *.user
-*.rsuser
 *.suo
 *.userosscache
 *.sln.docstates
 
-# Visual Studio cache/options directory
+# Visual Studio
 .vs/
 
-# VS Code local workspace settings
+# VS Code workspace settings
 .vscode/
 
-# Test results
-TestResults/
-*.trx
+# Local tooling folders
+.VSCodeCounter/
 
 # Logs
 *.log
 logs/
 
-# NuGet packages
-*.nupkg
-*.snupkg
+# NuGet packages cache folder (if used locally in repo)
+packages/
 
-# Dotnet generated files
-project.lock.json
-project.fragment.lock.json
-artifacts/
+# Test and coverage output
+TestResults/
+*.coverage
+*.coveragexml
 
-# Publish output
-publish/
+# ASP.NET Core local secrets and certificates
+secrets.json
+*.pfx
+*.snk
 
-# OS files
+# Local appsettings overrides (keep shared appsettings files tracked)
+appsettings.Local.json
+appsettings.*.local.json
+
+# OS generated files
 .DS_Store
 Thumbs.db
-Desktop.ini
-
-# Dotnet watch hot-reload
-*.hotreload.json
